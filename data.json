@@ -241,10 +241,9 @@
    "price": "от 2900 ₽",
    "why": "Опера и повод одеться красиво. Театральная площадь сейчас вся в огнях.",
    "k": "театр",
-   "url": "https://afisha.yandex.ru/moscow/theatre/places/bolshoi-teatr-novaia-stsena/schedule",
+   "url": "https://afisha.yandex.ru/moscow/opera/evgenii-onegin-shostakovich-bolshoi-teatr",
    "pick": 1,
-   "src": "Яндекс Афиша",
-   "weak": false
+   "src": "Яндекс Афиша"
   },
   {
    "id": "cherev",
@@ -369,7 +368,7 @@
    "why": "Спектакль Зимнего фестиваля Башмета.",
    "k": "театр",
    "src": "KudaGo",
-   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/",
+   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/#:~:text=%D0%A1%D0%BE%D0%B1%D0%BE%D1%80%D1%8F%D0%BD%D0%B5",
    "weak": false,
    "pick": 0
   },
@@ -388,7 +387,7 @@
    "why": "Персональная выставка, куратор Илья Волков.",
    "k": "люди",
    "src": "15 Carats",
-   "url": "https://15carats.ru/novosti/rozhdestvenskiy-market-v-chtivo-dome-schelkunchik-v-zotove-i-drugie-sobytiya-25-27-dekabrya-v-moskve",
+   "url": "https://15carats.ru/novosti/rozhdestvenskiy-market-v-chtivo-dome-schelkunchik-v-zotove-i-drugie-sobytiya-25-27-dekabrya-v-moskve#:~:text=%D0%9A%D0%B0%D1%82%D0%B0%D0%B1%D0%B0%D1%81%D0%B8%D1%81",
    "weak": false,
    "pick": 0
   },
@@ -537,10 +536,9 @@
    "price": "1100–1300 ₽",
    "why": "Фаворитка Людовика XV и её рококо: фарфор, шпалеры, украшения. В России такая выставка впервые.",
    "k": "кино",
-   "src": "гид Авиасейлс",
-   "url": "https://www.aviasales.ru/psgr/article/zimniye-vystavki-moskvy",
+   "src": "«Москвич Mag»",
+   "url": "https://moskvichmag.ru/gorod/1-dekabrya-v-pushkinskom-otkroetsya-pervaya-v-rossii-vystavka-o-markize-de-pompadur/",
    "pick": 0,
-   "weak": false,
    "lg": "Пушкинская карта, уточни в кассе",
    "lu": "https://travelto.ru/blog/vystavka-markiza-de-pompadur-triumf-rokoko-v-pushkinskom-muzee-2026-2027/",
    "add": "2026-12-27"
@@ -559,10 +557,9 @@
    "price": "бесплатно",
    "why": "Тот самый банан на скотче, а вокруг 20 000 лет скульптуры.",
    "k": "кино",
-   "src": "гид Авиасейлс",
-   "url": "https://www.aviasales.ru/psgr/article/zimniye-vystavki-moskvy",
+   "src": "The Blueprint",
+   "url": "https://theblueprint.ru/culture/art/things-idols-bananas-ges-2",
    "pick": 1,
-   "weak": false,
    "add": "2026-12-27"
   }
  ],
@@ -653,7 +650,7 @@
    "why": "Играет «Притяжение», объединение Даниила Когана.",
    "k": "музыка",
    "src": "The Blueprint",
-   "url": "https://theblueprint.ru/culture/music/january-2027-music",
+   "url": "https://theblueprint.ru/culture/music/january-2027-music#:~:text=%D0%9D%D0%BE%D1%87%D1%8C%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B0",
    "pick": 0
   },
   {
@@ -741,7 +738,7 @@
    "why": "Играют Хабенский и Ольга Литвинова, музыкой командует Башмет.",
    "k": "театр",
    "src": "KudaGo",
-   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/",
+   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/#:~:text=%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9E%D0%BD%D0%B5%D0%B3%D0%B8%D0%BD%D0%B0",
    "pick": 0
   },
   {
@@ -760,7 +757,7 @@
    "why": "Режиссёр Андрей Гончаров обещает прочесть Достоевского непривычно.",
    "k": "театр",
    "src": "РБК Стиль",
-   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650",
+   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650#p11",
    "pick": 0
   },
   {
@@ -796,7 +793,7 @@
    "why": "Евгений Миронов и Александра Урсуляк, а с ними Башмет. Ставит Марина Брусникина.",
    "k": "театр",
    "src": "KudaGo",
-   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/",
+   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/#:~:text=%D0%A1%D0%BE%D0%BD%20%D0%B2%20%D0%BB%D0%B5%D1%82%D0%BD%D1%8E%D1%8E%20%D0%BD%D0%BE%D1%87%D1%8C",
    "pick": 1
   },
   {
@@ -835,9 +832,8 @@
    "why": "Шостакович в постановке Александра Тителя. В тот же вечер Сурдин, зато есть второй показ 31 марта.",
    "k": "театр",
    "src": "сайт МАМТ",
-   "url": "https://stanmus.ru/",
-   "pick": 0,
-   "weak": true
+   "url": "https://stanmus.ru/shows/ledi-makbet-mtsenskogo-uezda/?date=04.02.27-19:00",
+   "pick": 0
   },
   {
    "id": "darkprince",
@@ -870,7 +866,7 @@
    "why": "Григоровичу сто лет. Танцуют солисты Большого, Мариинского и МАМТ.",
    "k": "театр",
    "src": "KudaGo",
-   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/",
+   "url": "https://kudago.com/msk/event/viii-mezhdunarodnyj-zimnij-festival-iskusstv-yu-ba/#:~:text=%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87%D0%B0",
    "pick": 1
   },
   {
@@ -889,9 +885,8 @@
    "why": "С ним Московский симфонический оркестр.",
    "k": "музыка",
    "src": "Мосбилет",
-   "url": "https://bilet.mos.ru/",
-   "pick": 1,
-   "weak": true
+   "url": "https://bilet.mos.ru/event/720908257/",
+   "pick": 1
   },
   {
    "id": "tech",
@@ -980,9 +975,8 @@
    "why": "Чехов без слов, балетом. Билеты на март продают с 15 декабря.",
    "k": "театр",
    "src": "сайт МАМТ",
-   "url": "https://stanmus.ru/",
-   "pick": 1,
-   "weak": true
+   "url": "https://stanmus.ru/shows/vishnyovyj-cad-sad-vishnyovyj/?date=13.03.27-19:00",
+   "pick": 1
   },
   {
    "id": "yashnikova",
@@ -1090,6 +1084,14 @@
  ],
  "watch": [
   {
+   "t": "Съёмки «Свояка» Димы Коваля",
+   "when": "новой московской даты пока нет",
+   "why": "Большое шоу, снимают при зрителях. В Москве прошлые съёмки были 11 декабря в Театре в Хамовниках. Билеты выкладывают частями, вход 18+ по паспорту.",
+   "src": "канал Димы Коваля",
+   "url": "https://t.me/s/etozhekoval",
+   "k": "люди"
+  },
+  {
    "t": "VILLIAN в клубах",
    "when": "новых дат пока нет",
    "why": "Артист из плейлиста. Сольник в TAU прошёл 27 ноября, слежу за каналом и гостевыми сетами.",
@@ -1116,21 +1118,21 @@
    "when": "премьера 13 января в 20:00, «Октябрь», прокат с 21 января",
    "why": "Как создавали OpenAI. Играют Юра Борисов и Эндрю Гарфилд. Билетов на премьеру в открытой продаже пока не нашёл.",
    "src": "Кинометро",
-   "url": "https://www.kinometro.ru/event"
+   "url": "https://www.kinometro.ru/event#:~:text=%D0%98%D0%A1%D0%9A%D0%A3%D0%A1%D0%A1%D0%A2%D0%92%D0%95%D0%9D%D0%9D%D0%AB%D0%99%20%D0%98%D0%9D%D0%A2%D0%95%D0%9B%D0%9B%D0%95%D0%9A%D0%A2"
   },
   {
    "t": "«Одноместная канава» Виктора Рыжакова",
    "when": "март",
    "why": "Откроет Новую сцену пространства «Внутри».",
    "src": "РБК Стиль",
-   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650"
+   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650#p13"
   },
   {
    "t": "«Игрок» в Театре Наций",
    "when": "июнь",
    "why": "Ставит режиссёр из Индии, Дипан Шивараман.",
    "src": "РБК Стиль",
-   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650"
+   "url": "https://style.rbc.ru/impressions/6b1012688f90b17c32689650#p12"
   },
   {
    "t": "Петербургский экономический форум",
@@ -1160,14 +1162,14 @@
    "when": "премьера 26 января в 20:00, «Октябрь»",
    "why": "Стругацкие с Цыгановым и Ходченковой. Билетов на премьеру пока не видно, обычный сеанс там же 27 января от 1320 ₽.",
    "src": "Кинометро",
-   "url": "https://www.kinometro.ru/event"
+   "url": "https://www.kinometro.ru/event#:~:text=%D0%90%D0%9B%D0%AC%D0%9F%D0%98%D0%9D%D0%98%D0%A1%D0%A2%D0%90"
   },
   {
    "t": "«Присяжная № 8» с обсуждением",
    "when": "16 января в 18:00, «Синема Парк Мосфильм»",
    "why": "Судебная драма Джима Шеридана с Вики Крипс, до проката 21 января. Жду билетов.",
    "src": "Кинометро",
-   "url": "https://www.kinometro.ru/event"
+   "url": "https://www.kinometro.ru/event#:~:text=%D0%9F%D0%A0%D0%98%D0%A1%D0%AF%D0%96%D0%9D%D0%90%D0%AF"
   },
   {
    "t": "Fortuna 812 в Петербурге",
@@ -1324,7 +1326,7 @@
    "dates": "14–19 января, 5 ночей",
    "why": "Двумя билетами «Победы».",
    "src": "tripdeals.ru",
-   "url": "https://tripdeals.ru/aviabilety/",
+   "url": "https://tripdeals.ru/aviabilety/antalya/",
    "hist": [
     [
      "2026-12-26",
@@ -1516,7 +1518,7 @@
    "date": "9–17 февраля",
    "why": "Pegasus Airlines, цена за одного. Нужен шенген. Обычную цену на странице не указали, перед покупкой перепроверь тариф и багаж.",
    "src": "tripdeals.ru",
-   "url": "https://tripdeals.ru/aviabilety/",
+   "url": "https://tripdeals.ru/aviabilety/bilbao/",
    "add": "2026-12-27"
   },
   {
@@ -1535,7 +1537,7 @@
    "date": "1–28 марта",
    "why": "Etihad Airways, цена за одного, поездка почти на месяц. Средний билет только в одну сторону около 33 750 ₽.",
    "src": "tripdeals.ru",
-   "url": "https://tripdeals.ru/aviabilety/"
+   "url": "https://tripdeals.ru/aviabilety/mae/"
   }
  ],
  "sales": [
