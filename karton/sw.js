@@ -1,5 +1,5 @@
 /* «Сторона Б» без сети: картон лежит в кармане, страница и афиша берутся из сети, если она отвечает */
-const C = 'side-731252f1', A = ["./", "../data.json", "app.js?v=731252f1", "world.bin?v=731252f1", "disk.webp?v=731252f1", "diskb.webp?v=731252f1", "cut.webp?v=731252f1", "cover.webp?v=731252f1", "coverw.webp?v=731252f1"];
+const C = 'side-ccb5eb4e', A = ["./", "../data.json", "app.js?v=ccb5eb4e", "world.bin?v=ccb5eb4e", "disk.webp?v=ccb5eb4e", "diskb.webp?v=ccb5eb4e", "pup.webp?v=ccb5eb4e", "cover.webp?v=ccb5eb4e", "coverw.webp?v=ccb5eb4e", "coal.webp?v=ccb5eb4e", "cut.webp?v=ccb5eb4e", "edge-k.webp?v=ccb5eb4e", "edge-p.webp?v=ccb5eb4e", "edge-r.webp?v=ccb5eb4e", "f.css?v=ccb5eb4e", "paper.webp?v=ccb5eb4e", "rug.webp?v=ccb5eb4e", "torn-k0.webp?v=ccb5eb4e", "torn-k1.webp?v=ccb5eb4e", "torn-p0.webp?v=ccb5eb4e", "torn-p1.webp?v=ccb5eb4e", "torn-r0.webp?v=ccb5eb4e", "torn-r1.webp?v=ccb5eb4e"];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(A)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('side-') && n != C).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
